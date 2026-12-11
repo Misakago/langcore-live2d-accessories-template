@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "name": "My LangCore Accessories",
+  "description": "Custom transparent PNG accessories for LangCore Live2D Studio.",
+  "author": "your-github-handle",
+  "license": "CC-BY-NC-ND-4.0",
+  "items": [
+    {
+      "id": "sample-badge",
+      "name": {
+        "zh-CN": "示例徽章",
+        "en": "Sample Badge"
+      },
+      "file": "assets/sample-badge.png",
+      "anchor": "head",
+      "x": 0,
+      "y": -0.9,
+      "scale": 0.45
+    }
+  ]
+}
